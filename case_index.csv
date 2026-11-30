@@ -1,0 +1,21 @@
+CaseID,Suspect drug,Adverse reaction,Naranjo total,Causality category
+SYN-PV-011,Metformin,Nausea,4,Possible
+SYN-PV-012,Amlodipine,Peripheral oedema,4,Possible
+SYN-PV-013,Ciprofloxacin,Tendon pain,4,Possible
+SYN-PV-014,Sertraline,Dizziness,1,Possible
+SYN-PV-015,Omeprazole,Headache,4,Possible
+SYN-PV-016,Losartan,Fatigue,2,Possible
+SYN-PV-017,Amoxicillin,Rash,4,Possible
+SYN-PV-018,Atorvastatin,Myalgia,4,Possible
+SYN-PV-019,Metformin,Nausea,2,Possible
+SYN-PV-020,Amlodipine,Peripheral oedema,2,Possible
+SYN-PV-021,Ciprofloxacin,Tendon pain,3,Possible
+SYN-PV-022,Sertraline,Dizziness,4,Possible
+SYN-PV-023,Omeprazole,Headache,1,Possible
+SYN-PV-024,Losartan,Fatigue,5,Probable
+SYN-PV-025,Amoxicillin,Rash,4,Possible
+SYN-PV-026,Atorvastatin,Myalgia,4,Possible
+SYN-PV-027,Metformin,Nausea,4,Possible
+SYN-PV-028,Amlodipine,Peripheral oedema,1,Possible
+SYN-PV-029,Ciprofloxacin,Tendon pain,4,Possible
+SYN-PV-030,Sertraline,Dizziness,5,Probable
